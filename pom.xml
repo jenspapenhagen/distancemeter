@@ -22,7 +22,7 @@
 
         <compiler-plugin.version>3.16.0</compiler-plugin.version>
         <quarkus.platform.version>4.0.1</quarkus.platform.version>
-        <surefire-plugin.version>3.6.1</surefire-plugin.version>
+        <surefire-plugin.version>3.7.0</surefire-plugin.version>
 
         <jmh.version>1.37</jmh.version>
 
